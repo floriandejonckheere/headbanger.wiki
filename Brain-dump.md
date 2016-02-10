@@ -1,0 +1,1 @@
+When requesting a resource, the server responds with either a 200 OK including the data, or a 202 Accepted to indicate that the request has been queued, but the data is not yet available. The latter should include a status monitor (URL) which can be used to idempotently query the data validity (using HEAD for example).
