@@ -1,3 +1,3 @@
 # Headbanger
 
-Headbanger is a music recommendation and discovery platform. It helps you discover new artists and albums based on your personal preference. You can rate individual artists, groups and releases to indicate music you like. To further tailor your profile to your needs and wants, you can prefer certain attributes above others, such as assigning a higher priority to musical style while decreasing lyrical importance. Headbanger will then continuously generate new suggestions you might like.
+Headbanger is a music recommendation and discovery platform. It helps you discover new artists and albums based on your personal preference. You can rate individual artists, groups and releases to indicate music you like.
